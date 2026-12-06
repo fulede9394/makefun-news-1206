@@ -1,8 +1,8 @@
 # The World — Sunday 6 December 2026
 
-[![make.fun](https://make.fun/api/badge/news-image-20261206/rank?owner=fulede9394&repo=makefun-news-1206)](https://make.fun/bounty/news-image-20261206)
-[![make.fun](https://make.fun/api/badge/news-image-20261206/reward?owner=fulede9394&repo=makefun-news-1206)](https://make.fun/bounty/news-image-20261206)
-[![make.fun](https://make.fun/api/badge/news-image-20261206/submissions?owner=fulede9394&repo=makefun-news-1206)](https://make.fun/bounty/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/fulede9394/makefun-news-1206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/fulede9394/makefun-news-1206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 A one-image front page summing up world news on Sunday 6 December 2026,
 for the [make.fun news-image-20261206 bounty](https://make.fun/bounty/news-image-20261206).
